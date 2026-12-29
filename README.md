@@ -102,6 +102,7 @@ The fast-moving frontier — using AI to do the work, not just talk about it:
 - **Claude** — strong reasoning and long-context work. [claude.com](https://claude.com)
 - **GitHub Copilot** — AI assistance in the editor. [github.com/features/copilot](https://github.com/features/copilot)
 - **Model Context Protocol (MCP)** — the open standard for connecting AI to tools and data. [modelcontextprotocol.io](https://modelcontextprotocol.io)
+- **PM AI Index** — find AI tools for status reports, meeting notes, planning, and risk management. [tools.effectiveprojectmanager.org](https://tools.effectiveprojectmanager.org)
 - **Prompt engineering** — learning to get reliable, structured output from LLMs.
 - **Responsible AI** — knowing when to trust AI output and when to verify it.
 
